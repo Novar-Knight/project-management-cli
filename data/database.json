@@ -1,0 +1,43 @@
+[
+    {
+        "id": "8e9bb945-48c2-4eba-8ae5-60182261eeb1",
+        "name": "Patrick",
+        "email": "patrick@gmail.com",
+        "projects": [
+            {
+                "id": "b41110cc-3d8c-4533-adc8-00b350dfd9f1",
+                "title": "CLI Tool",
+                "description": "",
+                "due_date": null,
+                "tasks": []
+            },
+            {
+                "id": "bef917c3-38df-4fe7-9926-74475200b936",
+                "title": "CLI Tool",
+                "description": "",
+                "due_date": null,
+                "tasks": []
+            },
+            {
+                "id": "a29c290e-b02b-4ada-98d9-2664c6803c04",
+                "title": "Nexusflow",
+                "description": "",
+                "due_date": null,
+                "tasks": []
+            },
+            {
+                "id": "a3e74a67-e94d-43fa-aa81-52b690ceb360",
+                "title": "Nexusflow",
+                "description": "",
+                "due_date": null,
+                "tasks": []
+            }
+        ]
+    },
+    {
+        "id": "f476ad7a-8d91-4a24-8edd-28826bde3eb7",
+        "name": "Patrick",
+        "email": "patrick@gmail.com",
+        "projects": []
+    }
+]
